@@ -1,0 +1,12212 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 36827 >>
+stream
+q
+0.070 0.140 0.280 rg
+48.00 717.89 499.28 78.00 re f
+Q
+q
+0.230 0.510 0.960 rg
+48.00 717.89 6.00 78.00 re f
+Q
+q
+0.580 0.770 0.990 rg
+BT
+/F2 8.20 Tf
+1 0 0 1 66.00 773.89 Tm
+(TALLER DE NOUS USOS DE LA INFORMÀTICA \(TNUI\)  •  ANÁLISIS Y RESUMEN TEÓRICO) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 18.00 Tf
+1 0 0 1 66.00 750.89 Tm
+(Práctica 2: Sistema Recomendador de Películas) Tj
+ET
+Q
+q
+0.850 0.900 0.960 rg
+BT
+/F1 10.00 Tf
+1 0 0 1 66.00 730.89 Tm
+(Factorización de Matrices con Sesgos, Optimización por SGD y Evaluación Experimental) Tj
+ET
+Q
+q
+0.070 0.140 0.280 rg
+BT
+/F2 12.60 Tf
+1 0 0 1 48.00 695.89 Tm
+(1. Contexto General y Objetivos de la Práctica 2) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+48.00 689.89 499.28 1.60 re f
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 676.89 Tm
+(La) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 63.07 676.89 Tm
+(Práctica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 105.38 676.89 Tm
+(2) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 115.00 676.89 Tm
+(consiste) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 155.12 676.89 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 170.20 676.89 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 182.00 676.89 Tm
+(conceptualización,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 266.78 676.89 Tm
+(diseño) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 299.83 676.89 Tm
+(arquitectónico,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 367.73 676.89 Tm
+(implementación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 440.53 676.89 Tm
+(desde) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 471.40 676.89 Tm
+(cero) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 494.63 676.89 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 503.71 676.89 Tm
+(validación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 663.09 Tm
+(empírica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 88.41 663.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 102.14 663.09 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 115.88 663.09 Tm
+(Sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 156.30 663.09 Tm
+(Recomendador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 230.47 663.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 244.74 663.09 Tm
+(Películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 290.07 663.09 Tm
+(basado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 325.05 663.09 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.78 663.09 Tm
+(filtrado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 371.03 663.09 Tm
+(colaborativo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 426.69 663.09 Tm
+(mediante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 469.84 663.09 Tm
+(Factorización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 535.84 663.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 48.00 649.29 Tm
+(Matrices) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 91.13 649.29 Tm
+(\(Matrix) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 126.62 649.29 Tm
+(Factorization) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 190.97 649.29 Tm
+(-) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 197.60 649.29 Tm
+(MF\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 218.38 649.29 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 237.54 649.29 Tm
+(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.96 649.29 Tm
+(basales,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 311.82 649.29 Tm
+(entrenado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 359.31 649.29 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.19 649.29 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 398.18 649.29 Tm
+(conjunto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 438.59 649.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 452.86 649.29 Tm
+(datos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 480.19 649.29 Tm
+(real) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 499.90 649.29 Tm
+(MovieLens) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 48.00 635.49 Tm
+(Small) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 72.50 635.49 Tm
+(.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 80.41 635.49 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 94.30 635.49 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 133.24 635.49 Tm
+(está) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 156.95 635.49 Tm
+(diseñado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 201.90 635.49 Tm
+(sin) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 219.60 635.49 Tm
+(recurrir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 255.81 635.49 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 266.44 635.49 Tm
+(ninguna) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 306.49 635.49 Tm
+(librería) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 341.62 635.49 Tm
+(externa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 379.49 635.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 395.56 635.49 Tm
+(recomendación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 467.74 635.49 Tm
+(ni) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 480.54 635.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 496.62 635.49 Tm
+(aprendizaje) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 621.69 Tm
+(automático,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 101.38 621.69 Tm
+(fundamentándose) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 182.55 621.69 Tm
+(exclusivamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 252.81 621.69 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 266.43 621.69 Tm
+(álgebra) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 301.84 621.69 Tm
+(matricial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 341.04 621.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 348.66 621.69 Tm
+(cálculo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 381.89 621.69 Tm
+(diferencial.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 606.39 Tm
+(Tal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.34 606.39 Tm
+(como) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 91.02 606.39 Tm
+(establece) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 135.69 606.39 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 146.04 606.39 Tm
+(enunciado,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 196.71 606.39 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 207.05 606.39 Tm
+(práctica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 244.09 606.39 Tm
+(articula) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.40 606.39 Tm
+(dos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 296.92 606.39 Tm
+(objetivos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.32 606.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 351.94 606.39 Tm
+(idéntica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 388.43 606.39 Tm
+(relevancia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.82 606.39 Tm
+(formativa:) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 591.09 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 591.09 Tm
+(Comprensión) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 131.24 591.09 Tm
+(profunda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 177.79 591.09 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 196.03 591.09 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 234.96 591.09 Tm
+(matemático:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 296.76 591.09 Tm
+(Entender) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 340.61 591.09 Tm
+(cómo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 368.65 591.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 380.35 591.09 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 416.57 591.09 Tm
+(descompone) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 476.76 591.09 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 493.36 591.09 Tm
+(preferencias) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 577.29 Tm
+(humanas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 108.20 577.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 122.99 577.29 Tm
+(tendencias) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 174.28 577.29 Tm
+(generales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 221.21 577.29 Tm
+(\(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 259.41 577.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 274.20 577.29 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 310.23 577.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 319.02 577.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 333.82 577.29 Tm
+(película\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 374.74 577.29 Tm
+(e) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 384.09 577.29 Tm
+(interacciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 445.71 577.29 Tm
+(latentes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 483.93 577.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.72 577.29 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 513.51 577.29 Tm
+(espacio) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 563.49 Tm
+(vectorial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 104.09 563.49 Tm
+(reducido;) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 148.00 563.49 Tm
+(cómo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 175.56 563.49 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 189.51 563.49 Tm
+(optimiza) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 229.60 563.49 Tm
+(mediante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 273.51 563.49 Tm
+(Descenso) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 320.68 563.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 335.18 563.49 Tm
+(Gradiente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 381.81 563.49 Tm
+(Estocástico) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.52 563.49 Tm
+(\(SGD\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 466.89 563.49 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 486.28 563.49 Tm
+(regularización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 549.69 Tm
+(L2;) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 80.35 549.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 87.97 549.69 Tm
+(cómo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 114.66 549.69 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 127.73 549.69 Tm
+(evalúa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 159.32 549.69 Tm
+(tanto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 183.84 549.69 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 194.19 549.69 Tm
+(precisión) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 236.13 549.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 249.75 549.69 Tm
+(predicción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 297.13 549.69 Tm
+(como) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 323.82 549.69 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 334.17 549.69 Tm
+(calidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 367.94 549.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 381.56 549.69 Tm
+(ordenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 444.20 549.69 Tm
+(\(ranking\).) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 534.39 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 534.39 Tm
+(Metodología) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 125.35 534.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 140.42 534.39 Tm
+(Desarrollo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 192.53 534.39 Tm
+(Guiado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 229.93 534.39 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 249.35 534.39 Tm
+(Especificaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 332.52 534.39 Tm
+(\(Spec-Driven) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 396.60 534.39 Tm
+(Development\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 465.03 534.39 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 486.10 534.39 Tm
+(IA:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 502.80 534.39 Tm
+(Aplicar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 534.39 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 520.59 Tm
+(flujo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 84.70 520.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.32 520.59 Tm
+(ingeniería) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 144.08 520.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 157.70 520.59 Tm
+(software) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 197.46 520.59 Tm
+(riguroso) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 235.58 520.59 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 249.20 520.59 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 259.55 520.59 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.62 520.59 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 288.97 520.59 Tm
+(estudiante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 336.91 520.59 Tm
+(diseña) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 368.51 520.59 Tm
+(primero) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 404.44 520.59 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 419.69 520.59 Tm
+(artefactos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 465.45 520.59 Tm
+(formales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 506.79 Tm
+(—especificación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 138.76 506.79 Tm
+(funcional) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 181.40 506.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 189.72 506.79 Tm
+(matemática,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 246.51 506.79 Tm
+(arquitectura) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 301.68 506.79 Tm
+(modular,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 343.22 506.79 Tm
+(plan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 365.16 506.79 Tm
+(secuencial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 414.87 506.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.19 506.79 Tm
+(tareas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 459.85 506.79 Tm
+(verificables) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 512.27 506.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 520.59 506.79 Tm
+(reglas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 492.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 77.67 492.99 Tm
+(colaboración—) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.79 492.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 153.46 492.99 Tm
+(supervisa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 198.17 492.99 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 208.56 492.99 Tm
+(implementación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 279.95 492.99 Tm
+(modular) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 318.12 492.99 Tm
+(asegurando) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 372.65 492.99 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 383.04 492.99 Tm
+(trazabilidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.92 492.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 443.59 492.99 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 453.98 492.99 Tm
+(ausencia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 495.97 492.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 509.64 492.99 Tm
+(fugas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 492.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 479.19 Tm
+(información.) Tj
+ET
+Q
+q
+0.070 0.140 0.280 rg
+BT
+/F2 12.60 Tf
+1 0 0 1 48.00 457.89 Tm
+(2. Análisis del Conjunto de Datos y Partición Temporal Causal) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+48.00 451.89 499.28 1.60 re f
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 438.89 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 59.79 438.89 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 96.62 438.89 Tm
+(utiliza) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 124.74 438.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 135.44 438.89 Tm
+(dataset) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 170.66 438.89 Tm
+(MovieLens) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 224.38 438.89 Tm
+(Small) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 250.53 438.89 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 256.32 438.89 Tm
+(estructurado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 313.87 438.89 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 327.84 438.89 Tm
+(dos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 346.71 438.89 Tm
+(fuentes:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 384.65 438.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 395.35 438.89 Tm
+(catálogo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.47 438.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.44 438.89 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 491.18 438.89 Tm
+(\(identificador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 425.09 Tm
+(único,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 77.28 425.09 Tm
+(título) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 101.65 425.09 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 120.58 425.09 Tm
+(año) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 140.06 425.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 154.08 425.09 Tm
+(estreno) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 189.90 425.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 197.92 425.09 Tm
+(géneros) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 236.46 425.09 Tm
+(separados) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 285.35 425.09 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 302.64 425.09 Tm
+(barras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 333.54 425.09 Tm
+(verticales\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 381.32 425.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 389.35 425.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 400.10 425.09 Tm
+(registro) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.91 425.09 Tm
+(histórico) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 475.52 425.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 489.55 425.09 Tm
+(interacciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 411.29 Tm
+(\(identificador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 107.78 411.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 122.35 411.29 Tm
+(usuario,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 160.89 411.29 Tm
+(identificador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.40 411.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 231.98 411.29 Tm
+(película,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 272.16 411.29 Tm
+(puntuación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 323.78 411.29 Tm
+(otorgada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 366.14 411.29 Tm
+(entre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 392.15 411.29 Tm
+(0,5) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 409.45 411.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 418.58 411.29 Tm
+(5,0) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 435.88 411.29 Tm
+(estrellas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 479.33 411.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 493.91 411.29 Tm
+(incrementos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 397.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 61.62 397.49 Tm
+(0,5,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 80.69 397.49 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 88.32 397.49 Tm
+(marca) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 118.27 397.49 Tm
+(temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 159.11 397.49 Tm
+(Unix\).) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+48.00 340.19 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 95.15 370.19 Tm
+(610) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 68.88 357.19 Tm
+(USUARIOS ÚNICOS) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 74.28 346.19 Tm
+(Total de perfiles |U|) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+175.32 340.19 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 216.72 370.19 Tm
+(9.742) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 191.53 357.19 Tm
+(PELÍCULAS TOTALES) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 198.68 346.19 Tm
+(Catálogo completo |I|) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+302.64 340.19 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 336.36 370.19 Tm
+(100.836) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 329.08 357.19 Tm
+(VALORACIONES) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 333.30 346.19 Tm
+(Interacciones |R|) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+429.96 340.19 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 465.22 370.19 Tm
+(1,697%) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 444.62 357.19 Tm
+(DENSIDAD MATRICIAL) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 455.89 346.19 Tm
+(Media global: 3,502) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 329.19 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 329.19 Tm
+(Dispersión) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 120.70 329.19 Tm
+(extrema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 164.33 329.19 Tm
+(e) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 175.83 329.19 Tm
+(indexación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 233.08 329.19 Tm
+(densa:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 270.71 329.19 Tm
+(De) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 289.29 329.19 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 307.86 329.19 Tm
+(5.942.620) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 357.51 329.19 Tm
+(combinaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 428.91 329.19 Tm
+(posibles) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 470.91 329.19 Tm
+(entre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 499.29 329.19 Tm
+(usuarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 542.38 329.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 315.39 Tm
+(películas,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 109.04 315.39 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 131.19 315.39 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 147.90 315.39 Tm
+(98,3%) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 179.33 315.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 193.87 315.39 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 205.13 315.39 Tm
+(matriz) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 235.45 315.39 Tm
+(está) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 257.61 315.39 Tm
+(vacía.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 287.40 315.39 Tm
+(Además,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 329.71 315.39 Tm
+(dado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 355.15 315.39 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 375.14 315.39 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 391.30 315.39 Tm
+(identificadores) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.12 315.39 Tm
+(originales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 503.70 315.39 Tm
+(presentan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 301.59 Tm
+(saltos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 93.34 301.59 Tm
+(numéricos,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.00 301.59 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 156.36 301.59 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 193.86 301.59 Tm
+(construye) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 240.08 301.59 Tm
+(diccionarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 295.55 301.59 Tm
+(bidireccionales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 364.10 301.59 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 384.18 301.59 Tm
+(proyectan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 430.95 301.59 Tm
+(usuarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 471.72 301.59 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 480.36 301.59 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 522.77 301.59 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 287.79 Tm
+(índices) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 97.77 287.79 Tm
+(matriciales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 147.32 287.79 Tm
+(continuos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 191.99 287.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 205.61 287.79 Tm
+(0) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 213.78 287.79 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 221.96 287.79 Tm
+(N-1,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 243.19 287.79 Tm
+(permitiendo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 297.11 287.79 Tm
+(acceso) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 330.88 287.79 Tm
+(directo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 363.02 287.79 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 376.64 287.79 Tm
+(memoria) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 417.48 287.79 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 431.10 287.79 Tm
+(tiempo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 463.23 287.79 Tm
+(constante.) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 272.49 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 272.49 Tm
+(Partición) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 111.94 272.49 Tm
+(Temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 162.06 272.49 Tm
+(Causal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 200.20 272.49 Tm
+(80/20) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 230.72 272.49 Tm
+(\(Prevención) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 292.82 272.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 310.27 272.49 Tm
+(Data) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 337.51 272.49 Tm
+(Leakage\):) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 389.26 272.49 Tm
+(Un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 407.79 272.49 Tm
+(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 434.49 272.49 Tm
+(habitual) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 474.81 272.49 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 491.72 272.49 Tm
+(sistemas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 272.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 258.69 Tm
+(recomendación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 133.72 258.69 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 146.79 258.69 Tm
+(dividir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 175.10 258.69 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 190.35 258.69 Tm
+(datos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.05 258.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 230.67 258.69 Tm
+(forma) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.44 258.69 Tm
+(aleatoria,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 301.47 258.69 Tm
+(lo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 311.82 258.69 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 330.89 258.69 Tm
+(provoca) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 368.48 258.69 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.55 258.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 397.90 258.69 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 432.75 258.69 Tm
+(aprenda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 471.44 258.69 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 244.89 Tm
+(comportamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 139.52 244.89 Tm
+(futuro) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 169.84 244.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 186.00 244.89 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 202.16 244.89 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 239.56 244.89 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 264.43 244.89 Tm
+(predecir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 305.10 244.89 Tm
+(decisiones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 356.65 244.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 372.82 244.89 Tm
+(su) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 388.43 244.89 Tm
+(pasado.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 428.56 244.89 Tm
+(Para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 454.52 244.89 Tm
+(simular) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 491.36 244.89 Tm
+(fielmente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 244.89 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 231.09 Tm
+(entorno) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 102.03 231.09 Tm
+(real) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 123.16 231.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 138.85 231.09 Tm
+(producción,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 194.30 231.09 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 211.62 231.09 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.43 231.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 287.12 231.09 Tm
+(cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 313.16 231.09 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 350.09 231.09 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 365.23 231.09 Tm
+(ordenan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 405.98 231.09 Tm
+(cronológicamente:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 490.85 231.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 503.27 231.09 Tm
+(80%) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 527.67 231.09 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 217.29 Tm
+(antiguo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 102.92 217.29 Tm
+(\(80.672) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 139.69 217.29 Tm
+(registros\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 188.42 217.29 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 202.30 217.29 Tm
+(destina) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 237.42 217.29 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 246.41 217.29 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 312.58 217.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 321.01 217.29 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 332.17 217.29 Tm
+(20%) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 355.31 217.29 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 378.46 217.29 Tm
+(reciente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 419.57 217.29 Tm
+(\(20.164) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 456.34 217.29 Tm
+(registros\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 505.07 217.29 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 514.05 217.29 Tm
+(prueba,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 203.49 Tm
+(garantizando) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 124.81 203.49 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.31 203.49 Tm
+(todo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 168.54 203.49 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 204.83 203.49 Tm
+(tenga) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 233.51 203.49 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.29 203.49 Tm
+(menos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.86 203.49 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 299.36 203.49 Tm
+(interacción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 350.90 203.49 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 365.96 203.49 Tm
+(entrenamiento.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.48 203.49 Tm
+(Toda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 461.97 203.49 Tm
+(estructura) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 509.70 203.49 Tm
+(derivada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 189.69 Tm
+(\(media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.43 189.69 Tm
+(global,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 131.77 189.69 Tm
+(mapeo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 166.21 189.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 181.58 189.69 Tm
+(índices) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.11 189.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 232.48 189.69 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 249.48 189.69 Tm
+(8.239) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.48 189.69 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 321.63 189.69 Tm
+(vistas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 351.15 189.69 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 366.53 189.69 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.64 189.69 Tm
+(e) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 443.57 189.69 Tm
+(historial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 481.81 189.69 Tm
+(consumido\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.93 189.69 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 175.89 Tm
+(calcula) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 97.22 175.89 Tm
+(exclusivamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 167.48 175.89 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 175.65 175.89 Tm
+(partir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 200.70 175.89 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 216.50 175.89 Tm
+(entrenamiento.) Tj
+ET
+Q
+0.80 0.84 0.88 RG 0.7 w
+48.00 38.00 m 547.28 38.00 l S
+q
+0.400 0.450 0.520 rg
+BT
+/F1 8.00 Tf
+1 0 0 1 48.00 26.00 Tm
+(Taller de Nous Usos de la Informàtica \(TNUI\)  •  Práctica 2: Resumen Teórico \(Sin Código\)) Tj
+ET
+Q
+q
+0.300 0.350 0.420 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 514.38 26.00 Tm
+(Página 1) Tj
+ET
+Q
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 39653 >>
+stream
+q
+0.070 0.140 0.280 rg
+BT
+/F2 12.60 Tf
+1 0 0 1 48.00 789.89 Tm
+(3. Funcionamiento Teórico y Arquitectura del Sistema) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+48.00 783.89 499.28 1.60 re f
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 767.89 Tm
+(3.1. Formulación de la Factorización de Matrices con Sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 754.89 Tm
+(La) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 63.55 754.89 Tm
+(puntuación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 116.14 754.89 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 137.13 754.89 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 152.68 754.89 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 189.46 754.89 Tm
+(otorga) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 221.89 754.89 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 231.99 754.89 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 252.98 754.89 Tm
+(película) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 291.40 754.89 Tm
+(no) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 306.95 754.89 Tm
+(depende) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 349.74 754.89 Tm
+(únicamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 405.04 754.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 420.59 754.89 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 432.86 754.89 Tm
+(afinidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 471.83 754.89 Tm
+(temática;) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 516.23 754.89 Tm
+(existen) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 741.09 Tm
+(efectos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 83.57 741.09 Tm
+(sistemáticos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 141.45 741.09 Tm
+(independientes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 211.88 741.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 226.75 741.09 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 238.34 741.09 Tm
+(interacción:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 292.42 741.09 Tm
+(usuarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 333.42 741.09 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 353.74 741.09 Tm
+(tienden) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 389.85 741.09 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 399.27 741.09 Tm
+(puntuar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 436.48 741.09 Tm
+(muy) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.96 741.09 Tm
+(alto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 478.73 741.09 Tm
+(o) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 488.14 741.09 Tm
+(muy) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 510.63 741.09 Tm
+(bajo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 533.12 741.09 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 727.29 Tm
+(naturaleza,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 99.21 727.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 106.83 727.29 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 148.22 727.29 Tm
+(universalmente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.39 727.29 Tm
+(prestigiosas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 272.40 727.29 Tm
+(o) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 280.57 727.29 Tm
+(mal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 299.09 727.29 Tm
+(valoradas.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 347.02 727.29 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 358.45 727.29 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 393.31 727.29 Tm
+(aisla) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 416.19 727.29 Tm
+(estos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 442.33 727.29 Tm
+(efectos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 713.49 Tm
+(descomponiendo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 125.35 713.49 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 135.70 713.49 Tm
+(predicción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 183.08 713.49 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 196.71 713.49 Tm
+(cuatro) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 226.66 713.49 Tm
+(términos:) Tj
+ET
+Q
+q
+0.950 0.970 0.990 rg
+0.750 0.820 0.900 RG 0.80 w
+66.00 665.19 463.28 41.00 re B
+Q
+q
+0.070 0.140 0.280 rg
+BT
+/F2 11.00 Tf
+1 0 0 1 173.53 687.69 Tm
+(r_pred\(u, i\)  =  mu  +  b_u  +  b_i  +  \( p_u  ·  q_i \)) Tj
+ET
+Q
+q
+0.350 0.420 0.520 rg
+BT
+/F3 8.40 Tf
+1 0 0 1 85.57 672.69 Tm
+(Fórmula de predicción: Media global \(mu\) + Sesgo usuario \(b_u\) + Sesgo película \(b_i\) + Producto escalar latente) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 655.19 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 655.19 Tm
+(Media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 95.12 655.19 Tm
+(global) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 127.32 655.19 Tm
+(\(mu\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 151.89 655.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 160.68 655.19 Tm
+(Sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 198.88 655.19 Tm
+(basales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 238.18 655.19 Tm
+(\(b_u,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 264.93 655.19 Tm
+(b_i\):) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 288.96 655.19 Tm
+(La) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 303.20 655.19 Tm
+(media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 333.23 655.19 Tm
+(global) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 362.72 655.19 Tm
+(establece) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 408.00 655.19 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 418.97 655.19 Tm
+(punto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 446.83 655.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 461.07 655.19 Tm
+(partida) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 494.37 655.19 Tm
+(\(aprox.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 528.21 655.19 Tm
+(3,50) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 641.39 Tm
+(estrellas\).) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 110.87 641.39 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 123.99 641.39 Tm
+(sesgo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 154.54 641.39 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 172.01 641.39 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 208.55 641.39 Tm
+(captura) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.63 641.39 Tm
+(cuán) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.28 641.39 Tm
+(generoso) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 316.54 641.39 Tm
+(o) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 326.39 641.39 Tm
+(severo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 360.20 641.39 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 374.95 641.39 Tm
+(respecto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 416.93 641.39 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 428.96 641.39 Tm
+(promedio,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 476.93 641.39 Tm
+(mientras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 518.91 641.39 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 539.66 641.39 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 627.59 Tm
+(sesgo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 92.87 627.59 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 108.67 627.59 Tm
+(ítem) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 130.45 627.59 Tm
+(refleja) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 159.86 627.59 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 170.21 627.59 Tm
+(calidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 203.98 627.59 Tm
+(percibida) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 246.47 627.59 Tm
+(general) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 281.87 627.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 295.50 627.59 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 305.84 627.59 Tm
+(película) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 342.34 627.59 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 355.96 627.59 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 366.31 627.59 Tm
+(comunidad.) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 612.29 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 612.29 Tm
+(Espacio) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 104.64 612.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 119.13 612.29 Tm
+(Factores) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 163.03 612.29 Tm
+(Latentes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 206.38 612.29 Tm
+(\(P) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 219.23 612.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 227.73 612.29 Tm
+(Q\):) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 244.94 612.29 Tm
+(Cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.42 612.29 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 306.60 612.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 314.56 612.29 Tm
+(cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.86 612.29 Tm
+(película) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 375.68 612.29 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 389.08 612.29 Tm
+(representan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 444.43 612.29 Tm
+(mediante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 487.79 612.29 Tm
+(vectores) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 527.88 612.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 541.83 612.29 Tm
+(k) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 598.49 Tm
+(=) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 73.27 598.49 Tm
+(20) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 87.72 598.49 Tm
+(dimensiones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 151.18 598.49 Tm
+(latentes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 188.22 598.49 Tm
+(.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 194.49 598.49 Tm
+(Estas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 222.55 598.49 Tm
+(dimensiones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 281.11 598.49 Tm
+(no) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 295.56 598.49 Tm
+(son) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 314.91 598.49 Tm
+(etiquetas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 358.23 598.49 Tm
+(manuales,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 406.99 598.49 Tm
+(sino) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 428.52 598.49 Tm
+(ejes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.04 598.49 Tm
+(abstractos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.80 598.49 Tm
+(aprendidos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 584.69 Tm
+(automáticamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 143.24 584.69 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 161.48 584.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 173.19 584.69 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 209.40 584.69 Tm
+(\(como) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 240.70 584.69 Tm
+(tono) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 263.85 584.69 Tm
+(serio) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 289.17 584.69 Tm
+(frente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 318.31 584.69 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 327.83 584.69 Tm
+(ligero,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 358.60 584.69 Tm
+(acción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 391.00 584.69 Tm
+(comercial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 437.00 584.69 Tm
+(frente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 466.14 584.69 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 475.67 584.69 Tm
+(cine) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 497.72 584.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 512.69 584.69 Tm
+(autor,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 541.83 584.69 Tm
+(o) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 570.89 Tm
+(épocas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 100.51 570.89 Tm
+(cinematográficas\).) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 185.48 570.89 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 199.11 570.89 Tm
+(producto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 242.16 570.89 Tm
+(escalar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.66 570.89 Tm
+(mide) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 304.81 570.89 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 317.35 570.89 Tm
+(alineación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 366.38 570.89 Tm
+(geométrica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 419.77 570.89 Tm
+(entre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 447.02 570.89 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 464.46 570.89 Tm
+(gustos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.25 570.89 Tm
+(ocultos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.21 570.89 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 557.09 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.86 557.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 106.48 557.09 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 121.73 557.09 Tm
+(atributos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 162.04 557.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 175.66 557.09 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 186.01 557.09 Tm
+(película.) Tj
+ET
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 538.79 Tm
+(3.2. Aprendizaje mediante Descenso de Gradiente Estocástico \(SGD\) y Regularización L2) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 525.79 Tm
+(Al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.07 525.79 Tm
+(entrenar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 99.92 525.79 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 127.79 525.79 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 147.49 525.79 Tm
+(matriz) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 177.52 525.79 Tm
+(tan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 194.50 525.79 Tm
+(dispersa,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 237.62 525.79 Tm
+(minimizar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 282.89 525.79 Tm
+(solo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 304.22 525.79 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 315.20 525.79 Tm
+(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 339.24 525.79 Tm
+(cuadrático) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.81 525.79 Tm
+(haría) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 413.50 525.79 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.20 525.79 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 444.18 525.79 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 479.67 525.79 Tm
+(memorizara) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.76 525.79 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 511.99 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 108.27 511.99 Tm
+(conocidas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 157.66 511.99 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 178.72 511.99 Tm
+(pesos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 210.13 511.99 Tm
+(extremos,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.42 511.99 Tm
+(perdiendo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 307.26 511.99 Tm
+(capacidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 357.20 511.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 373.36 511.99 Tm
+(generalizar.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.82 511.99 Tm
+(Por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.33 511.99 Tm
+(ello,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 473.57 511.99 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 489.18 511.99 Tm
+(optimiza) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 530.93 511.99 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 498.19 Tm
+(función) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 83.38 498.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.06 498.19 Tm
+(coste) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 125.27 498.19 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 144.85 498.19 Tm
+(regularización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 215.08 498.19 Tm
+(L2) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 230.30 498.19 Tm
+(\(coeficiente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 288.54 498.19 Tm
+(lambda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 326.63 498.19 Tm
+(=) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 336.14 498.19 Tm
+(0,02\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 362.26 498.19 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 382.39 498.19 Tm
+(penaliza) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 422.67 498.19 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 434.08 498.19 Tm
+(magnitud) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 478.17 498.19 Tm
+(excesiva) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 520.07 498.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.76 498.19 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 484.39 Tm
+(parámetros:) Tj
+ET
+Q
+q
+0.950 0.970 0.990 rg
+0.750 0.820 0.900 RG 0.80 w
+66.00 436.09 463.28 41.00 re B
+Q
+q
+0.070 0.140 0.280 rg
+BT
+/F2 11.00 Tf
+1 0 0 1 82.64 458.59 Tm
+(L  =  Sum [ \(r_ui - r_pred_ui\)^2 ]  +  lambda * \( ||p_u||^2 + ||q_i||^2 + b_u^2 + b_i^2 \)) Tj
+ET
+Q
+q
+0.350 0.420 0.520 rg
+BT
+/F3 8.40 Tf
+1 0 0 1 115.57 443.59 Tm
+(Función de pérdida regularizada minimizada mediante Descenso de Gradiente Estocástico \(SGD\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 426.09 Tm
+(Durante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 85.58 426.09 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 100.83 426.09 Tm
+(20) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 114.45 426.09 Tm
+(épocas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 150.95 426.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 165.11 426.09 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 235.36 426.09 Tm
+(\(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 258.77 426.09 Tm
+(tasa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 281.10 426.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 295.26 426.09 Tm
+(aprendizaje) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 351.91 426.09 Tm
+(lr) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 361.17 426.09 Tm
+(=) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 369.62 426.09 Tm
+(0,005\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 397.40 426.09 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 402.85 426.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 413.20 426.09 Tm
+(algoritmo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 456.22 426.09 Tm
+(baraja) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 412.29 Tm
+(aleatoriamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 115.68 412.29 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 131.07 412.29 Tm
+(80.672) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 163.90 412.29 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 221.77 412.29 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 232.26 412.29 Tm
+(inicio) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 257.45 412.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.21 412.29 Tm
+(cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 295.32 412.29 Tm
+(época) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 324.88 412.29 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 347.36 412.29 Tm
+(evitar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 374.18 412.29 Tm
+(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 408.09 412.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 421.86 412.29 Tm
+(orden) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.78 412.29 Tm
+(temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 490.77 412.29 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.53 412.29 Tm
+(ciclos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 525.89 412.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 539.66 412.29 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 398.49 Tm
+(convergencia.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 112.22 398.49 Tm
+(Para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 136.13 398.49 Tm
+(cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 160.59 398.49 Tm
+(interacción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 211.18 398.49 Tm
+(individual,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 257.97 398.49 Tm
+(calcula) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 291.68 398.49 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 302.51 398.49 Tm
+(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 326.42 398.49 Tm
+(residual) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 363.94 398.49 Tm
+(instantáneo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 417.82 398.49 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 425.93 398.49 Tm
+(actualiza) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 467.81 398.49 Tm
+(analíticamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.76 398.49 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 384.69 Tm
+(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 82.75 384.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 91.35 384.69 Tm
+(vectores) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 132.08 384.69 Tm
+(latentes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 170.10 384.69 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 186.87 384.69 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 222.70 384.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 231.30 384.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.90 384.69 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 257.22 384.69 Tm
+(película,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 297.42 384.69 Tm
+(conservando) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 357.22 384.69 Tm
+(temporalmente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 426.28 384.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 437.60 384.69 Tm
+(vector) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 467.99 384.69 Tm
+(previo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.37 384.69 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 515.15 384.69 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 370.89 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 70.33 370.89 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 89.41 370.89 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 99.75 370.89 Tm
+(actualización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 159.12 370.89 Tm
+(simultánea) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 209.23 370.89 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 225.03 370.89 Tm
+(vector) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 254.44 370.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 268.06 370.89 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 278.41 370.89 Tm
+(película) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 314.90 370.89 Tm
+(sea) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 333.43 370.89 Tm
+(matemáticamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 414.03 370.89 Tm
+(exacta.) Tj
+ET
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 352.59 Tm
+(3.3. Flujo Modular, Generación de Recomendaciones y Arranque en Frío \(Cold-Start\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 339.59 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.55 339.59 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.15 339.59 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 112.34 339.59 Tm
+(divide) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 141.78 339.59 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 156.52 339.59 Tm
+(cuatro) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 187.60 339.59 Tm
+(módulos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 228.47 339.59 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 248.11 339.59 Tm
+(responsabilidades) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 330.93 339.59 Tm
+(únicas:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 365.82 339.59 Tm
+(Cargador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 413.22 339.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 428.50 339.59 Tm
+(Datos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 459.56 339.59 Tm
+(\(ingesta,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 500.98 339.59 Tm
+(validación,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 325.79 Tm
+(división) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 83.40 325.79 Tm
+(temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 124.24 325.79 Tm
+(e) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 132.42 325.79 Tm
+(indexación\),) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 187.97 325.79 Tm
+(Modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 225.00 325.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 239.16 325.79 Tm
+(Factorización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 305.05 325.79 Tm
+(\(ajuste) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 337.19 325.79 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 354.07 325.79 Tm
+(SGD) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 378.03 325.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 385.66 325.79 Tm
+(predicción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.04 325.79 Tm
+(acotada\),) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 48.00 311.99 Tm
+(Recomendador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 123.72 311.99 Tm
+(\(filtrado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 160.78 311.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 176.06 311.99 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 219.11 311.99 Tm
+(ya) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 233.84 311.99 Tm
+(vistas,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 266.00 311.99 Tm
+(inferencia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 312.87 311.99 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 331.41 311.99 Tm
+(lotes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 356.49 311.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 365.78 311.99 Tm
+(enriquecimiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 439.33 311.99 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 459.51 311.99 Tm
+(títulos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 490.04 311.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 499.33 311.99 Tm
+(géneros\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 542.38 311.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 48.00 298.19 Tm
+(Evaluador) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.11 298.19 Tm
+(\(cálculo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 134.59 298.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 148.21 298.19 Tm
+(métricas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 187.96 298.19 Tm
+(predictivas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 237.52 298.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.15 298.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.77 298.19 Tm
+(ranking\).) Tj
+ET
+Q
+q
+0.980 0.990 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+48.00 169.49 499.28 122.40 re B
+Q
+q
+0.150 0.390 0.920 rg
+48.00 169.49 3.80 122.40 re f
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 60.00 276.89 Tm
+(Tratamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 122.31 276.89 Tm
+(Robusto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 168.27 276.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 185.93 276.89 Tm
+(Casos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 221.57 276.89 Tm
+(Extremos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 272.45 276.89 Tm
+(\(Cold-Start) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 329.30 276.89 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 340.97 276.89 Tm
+(Acotación\):) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 401.10 276.89 Tm
+(1\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 416.03 276.89 Tm
+(Toda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 444.59 276.89 Tm
+(predicción) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 495.47 276.89 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 512.05 276.89 Tm
+(satura) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 263.09 Tm
+(estrictamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 123.02 263.09 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 134.85 263.09 Tm
+(rango) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 164.11 263.09 Tm
+(permitido) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 208.62 263.09 Tm
+([0,5) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 229.70 263.09 Tm
+(-) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 237.17 263.09 Tm
+(5,0]) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 254.06 263.09 Tm
+(.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 260.98 263.09 Tm
+(2\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 273.90 263.09 Tm
+(Si) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 286.82 263.09 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 301.92 263.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 313.75 263.09 Tm
+(conjunto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 354.99 263.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 370.10 263.09 Tm
+(test) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 390.10 263.09 Tm
+(aparece) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.71 263.09 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.26 263.09 Tm
+(película) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 488.23 263.09 Tm
+(nunca) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 519.13 263.09 Tm
+(vista) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 249.29 Tm
+(durante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 99.06 249.29 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 112.52 249.29 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 181.00 249.29 Tm
+(\(ocurre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.86 249.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 234.59 249.29 Tm
+(1.503) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 264.95 249.29 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 309.45 249.29 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 328.36 249.29 Tm
+(catálogo\),) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 377.22 249.29 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 390.68 249.29 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 430.27 249.29 Tm
+(aplica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 461.70 249.29 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 483.88 249.29 Tm
+(jerarquía) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 528.38 249.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 235.49 Tm
+(retroceso) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 103.90 235.49 Tm
+(\(fallback\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 146.70 235.49 Tm
+(prediciendo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 200.41 235.49 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 208.91 235.49 Tm
+(partir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 234.29 235.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 248.24 235.49 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.92 235.49 Tm
+(media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 288.66 235.49 Tm
+(global) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 317.86 235.49 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 339.42 235.49 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 350.10 235.49 Tm
+(sesgo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 379.30 235.49 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 395.42 235.49 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 430.61 235.49 Tm
+(\(mu) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.54 235.49 Tm
+(+) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 459.32 235.49 Tm
+(b_u\).) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 484.70 235.49 Tm
+(Si) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 496.47 235.49 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 507.15 235.49 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 221.69 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 73.07 221.69 Tm
+(desconocido,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 133.54 221.69 Tm
+(emplea) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 168.40 221.69 Tm
+(\(mu) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 188.00 221.69 Tm
+(+) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 196.45 221.69 Tm
+(b_i\),) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 218.23 221.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 225.86 221.69 Tm
+(si) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 235.66 221.69 Tm
+(ambos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 267.79 221.69 Tm
+(son) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 286.31 221.69 Tm
+(nuevos,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 323.36 221.69 Tm
+(recurre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 357.12 221.69 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 365.29 221.69 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 375.64 221.69 Tm
+(media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 405.05 221.69 Tm
+(global) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.92 221.69 Tm
+(\(mu\).) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 459.51 221.69 Tm
+(3\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 470.94 221.69 Tm
+(Para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 207.89 Tm
+(recomendar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 117.73 207.89 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 134.07 207.89 Tm
+(Top-N) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 166.74 207.89 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 177.64 207.89 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 193.98 207.89 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 231.56 207.89 Tm
+(completamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 304.00 207.89 Tm
+(nuevo,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.87 207.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 351.94 207.89 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 391.14 207.89 Tm
+(sugiere) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 428.72 207.89 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 446.70 207.89 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 490.81 207.89 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 512.06 207.89 Tm
+(mayor) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 194.09 Tm
+(valoración) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 109.14 194.09 Tm
+(media) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 140.30 194.09 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 157.86 194.09 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 224.98 194.09 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.80 194.09 Tm
+(cuenten) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 285.15 194.09 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 305.43 194.09 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 320.80 194.09 Tm
+(soporte) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 357.97 194.09 Tm
+(mínimo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 394.57 194.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 409.95 194.09 Tm
+(10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 425.32 194.09 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 484.81 194.09 Tm
+(\(popularidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 60.00 180.29 Tm
+(cualificada\).) Tj
+ET
+Q
+0.80 0.84 0.88 RG 0.7 w
+48.00 38.00 m 547.28 38.00 l S
+q
+0.400 0.450 0.520 rg
+BT
+/F1 8.00 Tf
+1 0 0 1 48.00 26.00 Tm
+(Taller de Nous Usos de la Informàtica \(TNUI\)  •  Práctica 2: Resumen Teórico \(Sin Código\)) Tj
+ET
+Q
+q
+0.300 0.350 0.420 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 514.38 26.00 Tm
+(Página 2) Tj
+ET
+Q
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 46854 >>
+stream
+q
+0.070 0.140 0.280 rg
+BT
+/F2 12.60 Tf
+1 0 0 1 48.00 789.89 Tm
+(4. Resultados Obtenidos y Validación Experimental) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+48.00 783.89 499.28 1.60 re f
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 767.89 Tm
+(4.1. Evolución de la Curva de Aprendizaje) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 754.89 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 61.09 754.89 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 128.12 754.89 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.57 754.89 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 182.09 754.89 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 210.98 754.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 222.99 754.89 Tm
+(subconjunto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 280.21 754.89 Tm
+(temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 322.71 754.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 337.99 754.89 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 405.02 754.89 Tm
+(\(610) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.01 754.89 Tm
+(usuarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 470.43 754.89 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 479.71 754.89 Tm
+(8.239) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 508.61 754.89 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 741.09 Tm
+(activas\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 86.43 741.09 Tm
+(exhibe) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 119.98 741.09 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 141.00 741.09 Tm
+(disminución) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 197.41 741.09 Tm
+(continua,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 241.85 741.09 Tm
+(monótona) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 290.10 741.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 299.67 741.09 Tm
+(suave) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 330.49 741.09 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 348.24 741.09 Tm
+(Error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 374.69 741.09 Tm
+(Cuadrático) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 426.75 741.09 Tm
+(Medio) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.10 741.09 Tm
+(\(MSE\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 490.54 741.09 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 506.11 741.09 Tm
+(todas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.76 741.09 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 727.29 Tm
+(épocas,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 85.04 727.29 Tm
+(confirmando) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 141.69 727.29 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 160.76 727.29 Tm
+(tasa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 182.01 727.29 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 195.63 727.29 Tm
+(aprendizaje) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 249.01 727.29 Tm
+(bien) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 270.25 727.29 Tm
+(calibrada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 312.74 727.29 Tm
+(sin) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 327.99 727.29 Tm
+(divergencia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 380.82 727.29 Tm
+(ni) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 391.17 727.29 Tm
+(oscilaciones:) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+48.00 669.99 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 85.56 699.99 Tm
+(0,8452) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 79.32 686.99 Tm
+(MSE ÉPOCA 1) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 71.44 675.99 Tm
+(Inicio del aprendizaje) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+175.32 669.99 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 212.88 699.99 Tm
+(0,7364) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 206.64 686.99 Tm
+(MSE ÉPOCA 5) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 205.42 675.99 Tm
+(Ajuste de sesgos) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+302.64 669.99 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 340.20 699.99 Tm
+(0,6877) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 331.74 686.99 Tm
+(MSE ÉPOCA 10) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 326.91 675.99 Tm
+(Refinamiento latente) Tj
+ET
+Q
+q
+0.940 0.960 1.000 rg
+0.750 0.850 0.980 RG 0.80 w
+429.96 669.99 117.32 50.00 re B
+Q
+q
+0.110 0.300 0.850 rg
+BT
+/F2 13.80 Tf
+1 0 0 1 467.52 699.99 Tm
+(0,5995) Tj
+ET
+Q
+q
+0.100 0.150 0.250 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 459.06 686.99 Tm
+(MSE ÉPOCA 20) Tj
+ET
+Q
+q
+0.400 0.460 0.550 rg
+BT
+/F1 7.50 Tf
+1 0 0 1 457.57 675.99 Tm
+(Convergencia final) Tj
+ET
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 655.99 Tm
+(4.2. Evaluación Cuantitativa sobre el Conjunto de Prueba \(Test\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 642.99 Tm
+(Para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 73.37 642.99 Tm
+(evaluar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 110.17 642.99 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 122.47 642.99 Tm
+(capacidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 171.81 642.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 187.38 642.99 Tm
+(generalización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 255.23 642.99 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 284.41 642.99 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 301.60 642.99 Tm
+(20.164) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 336.24 642.99 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 400.83 642.99 Tm
+(futuras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 438.71 642.99 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 456.46 642.99 Tm
+(conjunto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.17 642.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 513.74 642.99 Tm
+(test,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.93 642.99 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 629.19 Tm
+(combinan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 95.16 629.19 Tm
+(dos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 115.63 629.19 Tm
+(familias) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 153.52 629.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 169.09 629.19 Tm
+(métricas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 210.79 629.19 Tm
+(complementarias:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 292.79 629.19 Tm
+(RMSE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 325.78 629.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 335.90 629.19 Tm
+(MAE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 362.35 629.19 Tm
+(\(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 386.64 629.19 Tm
+(cuantifican) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 438.16 629.19 Tm
+(cuán) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 464.08 629.19 Tm
+(cerca) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 492.71 629.19 Tm
+(está) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 515.91 629.19 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 528.21 629.19 Tm
+(nota) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 615.39 Tm
+(numérica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 91.46 615.39 Tm
+(predicha) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 132.21 615.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 146.27 615.39 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 157.06 615.39 Tm
+(nota) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 179.29 615.39 Tm
+(real\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 202.06 615.39 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 210.12 615.39 Tm
+(NDCG@10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 262.59 615.39 Tm
+(\(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 285.36 615.39 Tm
+(evalúa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 317.40 615.39 Tm
+(si) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 327.64 615.39 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.42 615.39 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 373.72 615.39 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.24 615.39 Tm
+(capaz) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 416.55 615.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 430.61 615.39 Tm
+(colocar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 465.36 615.39 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 479.42 615.39 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 495.11 615.39 Tm
+(primeras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 615.39 Tm
+(10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 601.59 Tm
+(posiciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 97.02 601.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 110.64 601.59 Tm
+(recomendación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 180.36 601.59 Tm
+(aquellas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 219.58 601.59 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 260.97 601.59 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 280.04 601.59 Tm
+(realmente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 326.34 601.59 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 347.58 601.59 Tm
+(gustaron) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 388.43 601.59 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 398.78 601.59 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.64 601.59 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 447.26 601.59 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 457.61 601.59 Tm
+(futuro\):) Tj
+ET
+Q
+q
+0.110 0.230 0.540 rg
+48.00 574.29 499.28 20.00 re f
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 55.00 580.29 Tm
+(Métrica) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 117.00 580.29 Tm
+(Significado e Interpretación) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 357.00 580.29 Tm
+(Resultado) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 429.00 580.29 Tm
+(Objetivo) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 491.00 580.29 Tm
+(Estado) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.880 0.910 0.950 RG 0.50 w
+48.00 554.29 499.28 20.00 re B
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 55.00 560.29 Tm
+(RMSE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 117.00 560.29 Tm
+(Raíz del error cuadrático medio \(penaliza errores graves\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 357.00 560.29 Tm
+(0,9009) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 429.00 560.29 Tm
+(< 0,9500) Tj
+ET
+Q
+q
+0.090 0.400 0.200 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 491.00 560.29 Tm
+(SUPERADO) Tj
+ET
+Q
+q
+0.970 0.980 1.000 rg
+0.880 0.910 0.950 RG 0.50 w
+48.00 534.29 499.28 20.00 re B
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 55.00 540.29 Tm
+(MAE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 117.00 540.29 Tm
+(Error absoluto medio directo en escala de estrellas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 357.00 540.29 Tm
+(0,6948) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 429.00 540.29 Tm
+(~ 0,6700) Tj
+ET
+Q
+q
+0.090 0.400 0.200 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 491.00 540.29 Tm
+(SUPERADO) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.880 0.910 0.950 RG 0.50 w
+48.00 514.29 499.28 20.00 re B
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 55.00 520.29 Tm
+(NDCG@10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 117.00 520.29 Tm
+(Calidad del ordenamiento Top-10 por relevancia real) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 357.00 520.29 Tm
+(0,7887) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 429.00 520.29 Tm
+(Alto ranking) Tj
+ET
+Q
+q
+0.090 0.400 0.200 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 491.00 520.29 Tm
+(SUPERADO) Tj
+ET
+Q
+q
+0.970 0.980 1.000 rg
+0.880 0.910 0.950 RG 0.50 w
+48.00 494.29 499.28 20.00 re B
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 55.00 500.29 Tm
+(Train MSE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 117.00 500.29 Tm
+(Reducción monótona del error de entrenamiento \(20 épocas\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 357.00 500.29 Tm
+(0,845 -> 0,599) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 8.50 Tf
+1 0 0 1 429.00 500.29 Tm
+(Decreciente) Tj
+ET
+Q
+q
+0.090 0.400 0.200 rg
+BT
+/F2 8.50 Tf
+1 0 0 1 491.00 500.29 Tm
+(SUPERADO) Tj
+ET
+Q
+q
+0.120 0.250 0.580 rg
+BT
+/F2 10.50 Tf
+1 0 0 1 48.00 480.29 Tm
+(4.3. Análisis Cualitativo de Predicciones y Recomendaciones Personalizadas) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 467.29 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 467.29 Tm
+(Precisión) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 111.21 467.29 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 125.73 467.29 Tm
+(predicciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 189.27 467.29 Tm
+(puntuales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 238.65 467.29 Tm
+(\(Valor) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 269.51 467.29 Tm
+(Real) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 293.29 467.29 Tm
+(vs.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 310.00 467.29 Tm
+(Predicho\):) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 361.55 467.29 Tm
+(En) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 376.62 467.29 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.33 467.29 Tm
+(comparación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 446.52 467.29 Tm
+(directa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 479.01 467.29 Tm
+(sobre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 506.61 467.29 Tm
+(pares) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.21 467.29 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 453.49 Tm
+(conjunto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 104.00 453.49 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 117.84 453.49 Tm
+(prueba,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 154.03 453.49 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 164.60 453.49 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 199.69 453.49 Tm
+(demuestra) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 248.93 453.49 Tm
+(gran) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.50 453.49 Tm
+(cercanía) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 312.03 453.49 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 330.78 453.49 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 346.25 453.49 Tm
+(valoraciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 404.21 453.49 Tm
+(reales) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.85 453.49 Tm
+(futuras.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 469.48 453.49 Tm
+(Por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 487.68 453.49 Tm
+(ejemplo,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 527.67 453.49 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 439.69 Tm
+(Braveheart) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 115.96 439.69 Tm
+(\(1995\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 148.30 439.69 Tm
+(valorada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 189.91 439.69 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 208.10 439.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 219.75 439.69 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 255.91 439.69 Tm
+(344) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 276.28 439.69 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 296.10 439.69 Tm
+(4,5) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 313.75 439.69 Tm
+(estrellas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 353.52 439.69 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 360.27 439.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 371.92 439.69 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 408.08 439.69 Tm
+(predice) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 444.24 439.69 Tm
+(4,10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 467.34 439.69 Tm
+(\(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 495.31 439.69 Tm
+(absoluto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.38 439.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 425.89 Tm
+(0,40\);) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 92.08 425.89 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 114.70 425.89 Tm
+(The) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 134.61 425.89 Tm
+(Princess) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 175.20 425.89 Tm
+(Bride) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 201.09 425.89 Tm
+(\(1987\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 232.43 425.89 Tm
+(valorada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 273.03 425.89 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 290.21 425.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 300.85 425.89 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 336.01 425.89 Tm
+(219) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 355.37 425.89 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 374.19 425.89 Tm
+(3,5) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 387.81 425.89 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 393.55 425.89 Tm
+(predice) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 428.70 425.89 Tm
+(3,98) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.79 425.89 Tm
+(\(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 477.76 425.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 491.68 425.89 Tm
+(0,48\);) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 519.75 425.89 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 527.67 425.89 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 412.09 Tm
+(In) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 74.90 412.09 Tm
+(the) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 91.24 412.09 Tm
+(Land) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 115.76 412.09 Tm
+(of) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 126.66 412.09 Tm
+(Women) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 163.15 412.09 Tm
+(\(2007\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 194.19 412.09 Tm
+(valorada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 234.50 412.09 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 251.39 412.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 261.73 412.09 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 296.59 412.09 Tm
+(414) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 315.66 412.09 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 334.19 412.09 Tm
+(4,0) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 347.81 412.09 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 353.26 412.09 Tm
+(estima) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 384.84 412.09 Tm
+(3,43) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 406.64 412.09 Tm
+(\(error) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.31 412.09 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 446.94 412.09 Tm
+(0,57\).) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 396.79 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 396.79 Tm
+(Coherencia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 122.74 396.79 Tm
+(entre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 152.08 396.79 Tm
+(Historial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 196.66 396.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 207.48 396.79 Tm
+(Recomendaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 299.45 396.79 Tm
+(Top-10:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 340.21 396.79 Tm
+(El) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 354.29 396.79 Tm
+(análisis) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 392.34 396.79 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 410.79 396.79 Tm
+(historial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.92 396.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 466.19 396.79 Tm
+(entrenamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 534.21 396.79 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 382.99 Tm
+(Usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 103.48 382.99 Tm
+(1) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 111.91 382.99 Tm
+(\(186) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 134.51 382.99 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 176.18 382.99 Tm
+(valoradas,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 224.37 382.99 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 243.16 382.99 Tm
+(puntuación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 294.09 382.99 Tm
+(máxima) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 331.38 382.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 345.27 382.99 Tm
+(5,0) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 361.88 382.99 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 375.77 382.99 Tm
+(clásicos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 413.61 382.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 427.50 382.99 Tm
+(drama) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.26 382.99 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 466.15 382.99 Tm
+(crimen) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 498.54 382.99 Tm
+(como) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 525.49 382.99 Tm
+(Fight) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 369.19 Tm
+(Club) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 84.15 369.19 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 90.66 369.19 Tm
+(American) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 135.83 369.19 Tm
+(History) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 170.10 369.19 Tm
+(X) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 176.64 369.19 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 183.15 369.19 Tm
+(Goodfellas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 229.99 369.19 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 236.50 369.19 Tm
+(Reservoir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 282.21 369.19 Tm
+(Dogs) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 308.87 369.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 317.55 369.19 Tm
+(Fargo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 343.15 369.19 Tm
+(\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 350.20 369.19 Tm
+(explica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 384.48 369.19 Tm
+(perfectamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.90 369.19 Tm
+(sus) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 469.94 369.19 Tm
+(recomendaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 355.39 Tm
+(Top-10:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 102.51 355.39 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 114.88 355.39 Tm
+(sistema) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 153.39 355.39 Tm
+(filtra) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 176.64 355.39 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 193.91 355.39 Tm
+(186) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 215.00 355.39 Tm
+(películas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.41 355.39 Tm
+(ya) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 273.51 355.39 Tm
+(vistas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 303.30 355.39 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 312.94 355.39 Tm
+(recomienda) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 368.88 355.39 Tm
+(obras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 398.13 355.39 Tm
+(maestras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 443.17 355.39 Tm
+(no) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.82 355.39 Tm
+(consumidas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 515.84 355.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 531.48 355.39 Tm
+(alta) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 341.59 Tm
+(afinidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 101.60 341.59 Tm
+(dramática) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 147.91 341.59 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 156.09 341.59 Tm
+(narrativa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 197.49 341.59 Tm
+(como) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 224.74 341.59 Tm
+(The) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 244.90 341.59 Tm
+(Shawshank) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 298.84 341.59 Tm
+(Redemption) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 354.96 341.59 Tm
+(\(1994\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 383.28 341.59 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 389.29 341.59 Tm
+(Dr.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 405.63 341.59 Tm
+(Strangelove) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 461.21 341.59 Tm
+(\(1964\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 489.53 341.59 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 495.54 341.59 Tm
+(Casablanca) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 327.79 Tm
+(\(1942\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 95.05 327.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 102.67 327.79 Tm
+(One) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 123.92 327.79 Tm
+(Flew) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 147.33 327.79 Tm
+(Over) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 171.29 327.79 Tm
+(the) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 187.64 327.79 Tm
+(Cuckoo's) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 230.36 327.79 Tm
+(Nest) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 253.23 327.79 Tm
+(\(1975\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 281.55 327.79 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 287.00 327.79 Tm
+(todas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 313.69 327.79 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 332.22 327.79 Tm
+(valoración) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 379.60 327.79 Tm
+(predicha) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 419.91 327.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 433.53 327.79 Tm
+(5,0) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 447.15 327.79 Tm
+(.) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 52.00 312.49 Tm
+(•) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 64.00 312.49 Tm
+(Diversidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 117.54 312.49 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 126.42 312.49 Tm
+(adaptación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 181.58 312.49 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 190.46 312.49 Tm
+(perfiles) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 228.75 312.49 Tm
+(críticos:) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 270.30 312.49 Tm
+(Al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 282.44 312.49 Tm
+(comparar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 327.25 312.49 Tm
+(las) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 343.21 312.49 Tm
+(listas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 368.96 312.49 Tm
+(Top-10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 403.44 312.49 Tm
+(entre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.20 312.49 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 445.16 312.49 Tm
+(usuarios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 485.62 312.49 Tm
+(1,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 497.22 312.49 Tm
+(10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 511.55 312.49 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 519.88 312.49 Tm
+(50,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 536.93 312.49 Tm
+(se) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 298.69 Tm
+(observa) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 102.65 298.69 Tm
+(cómo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 130.40 298.69 Tm
+(interactúan) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 182.67 298.69 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 198.98 298.69 Tm
+(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 233.82 298.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 242.51 298.69 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.82 298.69 Tm
+(factores) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 297.47 298.69 Tm
+(latentes.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 338.31 298.69 Tm
+(Mientras) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 379.67 298.69 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 399.80 298.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 411.22 298.69 Tm
+(Usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 448.77 298.69 Tm
+(1) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 458.01 298.69 Tm
+(\(sesgo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 491.21 298.69 Tm
+(positivo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 528.22 298.69 Tm
+(alto\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 284.89 Tm
+(recibe) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 96.53 284.89 Tm
+(predicciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 157.38 284.89 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 174.13 284.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 187.60 284.89 Tm
+(techo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.42 284.89 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 234.16 284.89 Tm
+(5,0,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 256.35 284.89 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 269.82 284.89 Tm
+(Usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 312.15 284.89 Tm
+(10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 328.90 284.89 Tm
+(obtiene) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 366.89 284.89 Tm
+(recomendaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 450.07 284.89 Tm
+(encabezadas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 514.21 284.89 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 534.22 284.89 Tm
+(Dr.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 271.09 Tm
+(Strangelove) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 116.29 271.09 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 122.47 271.09 Tm
+(The) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 142.80 271.09 Tm
+(Philadelphia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 199.63 271.09 Tm
+(Story) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 225.95 271.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 234.30 271.09 Tm
+(Hoop) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 261.17 271.09 Tm
+(Dreams) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 298.92 271.09 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 318.16 271.09 Tm
+(notas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 345.58 271.09 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 359.93 271.09 Tm
+(torno) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 385.71 271.09 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 394.61 271.09 Tm
+(4,00) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 417.12 271.09 Tm
+(-) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 423.84 271.09 Tm
+(4,17) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 442.91 271.09 Tm
+(;) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.08 271.09 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 457.43 271.09 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 468.50 271.09 Tm
+(Usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 508.43 271.09 Tm
+(50) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 522.78 271.09 Tm
+(\(perfil) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 257.29 Tm
+(más) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 86.30 257.29 Tm
+(estricto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 121.68 257.29 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 133.09 257.29 Tm
+(puntuar\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 173.38 257.29 Tm
+(recibe) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 203.85 257.29 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 223.99 257.29 Tm
+(selección) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 268.62 257.29 Tm
+(diferenciada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 325.79 257.29 Tm
+(liderada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 364.44 257.29 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 382.39 257.29 Tm
+(The) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 403.07 257.29 Tm
+(Bridge) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 435.18 257.29 Tm
+(on) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 449.87 257.29 Tm
+(the) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 467.28 257.29 Tm
+(River) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 493.93 257.29 Tm
+(Kwai) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 518.96 257.29 Tm
+(\(3,53\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 544.56 257.29 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 64.00 243.49 Tm
+(Amélie) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 96.67 243.49 Tm
+(\(3,51\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 122.27 243.49 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 127.72 243.49 Tm
+(Brazil) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 154.94 243.49 Tm
+(\(3,48\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 183.27 243.49 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 190.89 243.49 Tm
+(Eternal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 224.66 243.49 Tm
+(Sunshine) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 268.24 243.49 Tm
+(of) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 279.14 243.49 Tm
+(the) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 295.49 243.49 Tm
+(Spotless) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 335.79 243.49 Tm
+(Mind) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F3 9.80 Tf
+1 0 0 1 359.75 243.49 Tm
+(\(3,47\)) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 385.35 243.49 Tm
+(.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 390.80 243.49 Tm
+(Esto) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 413.13 243.49 Tm
+(demuestra) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 462.15 243.49 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 481.23 243.49 Tm
+(lo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 229.69 Tm
+(determinante) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 125.81 229.69 Tm
+(para) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 150.05 229.69 Tm
+(recomendar) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 206.95 229.69 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 221.92 229.69 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 234.17 229.69 Tm
+(orden) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 263.85 229.69 Tm
+(relativo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 300.06 229.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 315.58 229.69 Tm
+(preferencia) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 369.22 229.69 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 384.74 229.69 Tm
+(cada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 410.60 229.69 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 447.36 229.69 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 456.88 229.69 Tm
+(su) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 471.85 229.69 Tm
+(afinidad) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 510.79 229.69 Tm
+(vectorial) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 64.00 215.89 Tm
+(latente.) Tj
+ET
+Q
+q
+0.070 0.140 0.280 rg
+BT
+/F2 12.60 Tf
+1 0 0 1 48.00 194.59 Tm
+(5. Conclusiones) Tj
+ET
+Q
+q
+0.150 0.390 0.920 rg
+48.00 188.59 499.28 1.60 re f
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 175.59 Tm
+(La) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 61.62 175.59 Tm
+(Práctica) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 99.74 175.59 Tm
+(2) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 107.92 175.59 Tm
+(demuestra) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 156.94 175.59 Tm
+(satisfactoriamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 239.18 175.59 Tm
+(que) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 258.25 175.59 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.87 175.59 Tm
+(modelo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 306.73 175.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 320.35 175.59 Tm
+(Factorización) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 386.25 175.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 400.41 175.59 Tm
+(Matrices) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 442.89 175.59 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 463.04 175.59 Tm
+(sesgos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 161.79 Tm
+(implementado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 114.18 161.79 Tm
+(desde) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.51 161.79 Tm
+(cero) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 169.21 161.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 178.74 161.79 Tm
+(entrenado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 227.51 161.79 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 247.94 161.79 Tm
+(SGD) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 273.82 161.79 Tm
+(regularizado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 336.72 161.79 Tm
+(es) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 351.71 161.79 Tm
+(capaz) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 382.49 161.79 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 398.02 161.79 Tm
+(extraer) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 433.16 161.79 Tm
+(representaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 512.96 161.79 Tm
+(latentes) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 147.99 Tm
+(altamente) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 94.77 147.99 Tm
+(expresivas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 145.34 147.99 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 154.53 147.99 Tm
+(partir) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 180.59 147.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 195.23 147.99 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 215.31 147.99 Tm
+(matriz) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 245.73 147.99 Tm
+(con) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 265.26 147.99 Tm
+(apenas) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 301.15 147.99 Tm
+(un) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 315.78 147.99 Tm
+(1,7%) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 341.85 147.99 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 356.49 147.99 Tm
+(densidad.) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 402.72 147.99 Tm
+(Gracias) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 440.22 147.99 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.41 147.99 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 460.77 147.99 Tm
+(partición) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 505.89 147.99 Tm
+(temporal) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 48.00 134.19 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 66.93 134.19 Tm
+(usuario) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 105.46 134.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 113.50 134.19 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 124.26 134.19 Tm
+(tratamiento) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 176.42 134.19 Tm
+(sistemático) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 228.57 134.19 Tm
+(del) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 244.78 134.19 Tm
+(cold-start) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 289.43 134.19 Tm
+(,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 295.30 134.19 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 306.06 134.19 Tm
+(evaluación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 356.04 134.19 Tm
+(está) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 377.70 134.19 Tm
+(libre) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 399.35 134.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 413.39 134.19 Tm
+(fuga) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 435.60 134.19 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 449.63 134.19 Tm
+(información) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 503.42 134.19 Tm
+(al) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 514.18 134.19 Tm
+(futuro) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 542.38 134.19 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 120.39 Tm
+(supera) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 82.05 120.39 Tm
+(todos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 110.11 120.39 Tm
+(los) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 126.72 120.39 Tm
+(criterios) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 165.11 120.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 180.09 120.39 Tm
+(aceptación) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 231.57 120.39 Tm
+(exigidos) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 271.61 120.39 Tm
+(en) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 286.59 120.39 Tm
+(el) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 298.31 120.39 Tm
+(enunciado) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 347.61 120.39 Tm
+(\(RMSE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 383.28 120.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 398.26 120.39 Tm
+(0,9009) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 432.32 120.39 Tm
+(<) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 442.13 120.39 Tm
+(0,95,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 468.01 120.39 Tm
+(MAE) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 493.34 120.39 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 508.32 120.39 Tm
+(0,6948) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 542.38 120.39 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 106.59 Tm
+(NDCG@10) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 101.48 106.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 116.17 106.59 Tm
+(0,7887\),) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 155.91 106.59 Tm
+(consolidando) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 217.44 106.59 Tm
+(a) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 226.68 106.59 Tm
+(la) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 238.09 106.59 Tm
+(vez) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 257.13 106.59 Tm
+(una) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 277.27 106.59 Tm
+(metodología) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 334.98 106.59 Tm
+(de) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 349.67 106.59 Tm
+(desarrollo) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 396.48 106.59 Tm
+(guiada) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 429.69 106.59 Tm
+(por) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 447.64 106.59 Tm
+(especificaciones) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 523.32 106.59 Tm
+(clara,) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 48.00 92.79 Tm
+(auditable) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 90.49 92.79 Tm
+(y) Tj
+ET
+Q
+q
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 98.12 92.79 Tm
+(robusta.) Tj
+ET
+Q
+0.80 0.84 0.88 RG 0.7 w
+48.00 38.00 m 547.28 38.00 l S
+q
+0.400 0.450 0.520 rg
+BT
+/F1 8.00 Tf
+1 0 0 1 48.00 26.00 Tm
+(Taller de Nous Usos de la Informàtica \(TNUI\)  •  Práctica 2: Resumen Teórico \(Sin Código\)) Tj
+ET
+Q
+q
+0.300 0.350 0.420 rg
+BT
+/F2 8.00 Tf
+1 0 0 1 514.38 26.00 Tm
+(Página 3) Tj
+ET
+Q
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000438 00000 n 
+0000037318 00000 n 
+0000037470 00000 n 
+0000077176 00000 n 
+0000077328 00000 n 
+0000124236 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+124390
+%%EOF
